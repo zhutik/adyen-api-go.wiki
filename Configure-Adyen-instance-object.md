@@ -1,6 +1,8 @@
 This code shows how to configure basic Adyen instance
 
 ```go
+import "github.com/zhutik/adyen-api-go"
+
 instance := adyen.New(
     adyen.Testing,            // supports adyen.Testing or adyen.Production
     "ADYEN_USERNAME",         // API account username
