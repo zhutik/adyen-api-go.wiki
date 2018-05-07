@@ -58,7 +58,7 @@ if err != nil {
 // do something with a response
 ```
 
-### Refund authorized transaction
+### Refund capture transaction
 ***
 
 
